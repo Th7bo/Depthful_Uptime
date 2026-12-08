@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.th7bo.com.ico",
     "slug": "th7bo-com",
     "status": "up",
-    "uptime": "81.70%",
+    "uptime": "81.73%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "70.64%",
+    "uptimeWeek": "86.93%",
     "uptimeMonth": "61.82%",
-    "uptimeYear": "79.42%",
-    "time": 1052,
-    "timeDay": 255,
-    "timeWeek": 400,
-    "timeMonth": 897,
-    "timeYear": 1145,
+    "uptimeYear": "79.73%",
+    "time": 1053,
+    "timeDay": 293,
+    "timeWeek": 387,
+    "timeMonth": 846,
+    "timeYear": 1142,
     "dailyMinutesDown": {
       "2026-02-08": 1005,
       "2026-02-07": 1440,
@@ -78,7 +78,6 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
       "2026-03-30": 23,
       "2026-04-21": 29,
       "2026-04-27": 27,
@@ -104,18 +103,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/panel.th7bo.com.ico",
     "slug": "panel-th7bo-com",
     "status": "down",
-    "uptime": "46.58%",
+    "uptime": "46.52%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 373,
+    "time": 376,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 405,
+      "2026-12-08": 607,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -478,8 +478,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -488,18 +487,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "manager-th7bo-dev",
     "status": "down",
-    "uptime": "4.40%",
+    "uptime": "4.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 15777,
-    "timeDay": 19501,
-    "timeWeek": 19513,
-    "timeMonth": 19592,
-    "timeYear": 19618,
+    "time": 15816,
+    "timeDay": 19667,
+    "timeWeek": 19532,
+    "timeMonth": 19601,
+    "timeYear": 19617,
     "dailyMinutesDown": {
-      "2026-12-07": 405,
+      "2026-12-08": 607,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -862,8 +862,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -872,7 +871,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "th7bo-pics",
     "status": "down",
-    "uptime": "7.51%",
+    "uptime": "7.50%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -883,7 +882,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 405,
+      "2026-12-08": 607,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1246,8 +1246,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -1256,18 +1255,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "azul-th7bo-dev",
     "status": "down",
-    "uptime": "17.55%",
+    "uptime": "17.51%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 131,
-    "timeDay": 93,
-    "timeWeek": 130,
-    "timeMonth": 106,
+    "timeDay": 77,
+    "timeWeek": 123,
+    "timeMonth": 104,
     "timeYear": 115,
     "dailyMinutesDown": {
-      "2026-12-07": 406,
+      "2026-12-08": 607,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1630,8 +1630,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   }
 ]
